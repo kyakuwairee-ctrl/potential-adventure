@@ -1,4 +1,3 @@
-
  Sales Performance Dashboard
 
 A Power BI dashboard analysing sales performance to support data-driven business decisions.
@@ -16,7 +15,7 @@ Key Insights
 - Best and worst performing areas
 
 Dashboard Preview
-![Sales Performance Dashboard](Sales_Performance_Dashboard.pdf)
+[Sales Performance Dashboard](Sales_Performance_Dashboard.pdf)
 
 What I Did
 - Cleaned and transformed data in Power Query
